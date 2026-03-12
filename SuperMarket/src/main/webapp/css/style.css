@@ -1,0 +1,159 @@
+@charset "UTF-8";
+
+/* ================= GLOBAL RESET ================= */
+
+body{
+    margin:0;
+    padding:0;
+    font-family:'Segoe UI', Arial;
+    background:#1B263B; /* Midnight Blue */
+    color:#E0E1DD; /* Mist Gray Text */
+}
+
+/* ================= CENTER CARD PAGES ================= */
+
+.center-page{
+    background:linear-gradient(135deg,#1B263B,#0D1B2A);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.main{
+    width:500px;
+    background:#E0E1DD; /* Mist Gray Card */
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.3);
+    text-align:center;
+    color:#0D1B2A;
+}
+
+/* ================= DASHBOARD BUTTONS ================= */
+
+.dash-btn{
+    display:block;
+    width:100%;
+    padding:15px;
+    margin:15px 0;
+    background:#415A77; /* Accent Blue */
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.dash-btn:hover{
+    background:#2E4057; /* Hover Blue */
+    transform:scale(1.03);
+}
+
+.logout-btn{
+    background:#8B0000;
+}
+
+.logout-btn:hover{
+    background:#6B0000;
+}
+
+/* ================= FORM INPUTS ================= */
+
+.main form{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+    align-items:center;
+}
+
+/* ALL INPUTS SAME SIZE */
+.main form input{
+    width:100%;
+    max-width:400px;
+    padding:12px;
+    border-radius:6px;
+    border:1px solid #C7CCD8;
+    font-size:16px;
+}
+
+/* ================= PRIMARY BUTTON (Full Width) ================= */
+
+.main form button{
+    width:100%;
+    max-width:400px;
+    padding:12px;
+    background:#415A77;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.main form button:hover{
+    background:#2E4057;
+    transform:scale(1.05);
+}
+
+/* ================= SMALL BUTTONS (Cart etc) ================= */
+
+.small-btn{
+    display:inline-block;
+    padding:10px 20px;
+    background:#415A77;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:15px;
+    font-weight:bold;
+    cursor:pointer;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.small-btn:hover{
+    background:#2E4057;
+    transform:scale(1.05);
+}
+
+/* ================= INVOICE TABLE ================= */
+
+.invoice-page{
+    background:#1B263B;
+    padding:50px;
+}
+
+.invoice-container{
+    width:1100px;
+    margin:auto;
+    background:#E0E1DD;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+    color:#0D1B2A;
+}
+
+.invoice-table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:white;
+    color:#0D1B2A;
+}
+
+.invoice-table th{
+    background:#0D1B2A;
+    color:#E0E1DD;
+    padding:15px;
+    border:1px solid #1B263B;
+}
+
+.invoice-table td{
+    padding:15px;
+    text-align:center;
+    border:1px solid #C7CCD8;
+}
